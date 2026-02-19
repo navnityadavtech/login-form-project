@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        body{
+            background-color: #f5d6d6;
+            font-family: Arial;
+        }
+
+        h2{
+            text-align: center;
+        }
+
+        .container{
+            width: 600px;
+            margin: auto;
+        }
+
+        label{
+            display: inline-block;
+            width: 150px;
+        }
+
+        input, select, textarea{
+            padding: 5px;
+        }
+
+        .row{
+            margin-bottom: 15px;
+        }
+
+        .gender, .dept{
+            margin-left: 150px;
+        }
+
+        .btn{
+            text-align: center;
+        }
+    </style>
+
+</head>
+<body>
+
+<h2>Student Registration Form</h2>
+
+<div class="container">
+
+<form>
+
+<div class="row">
+<label>Roll no. :</label>
+<input type="text" name="roll">
+</div>
+
+<div class="row">
+<label>Student name :</label>
+<input type="text" placeholder="First Name">
+ -
+<input type="text" placeholder="Last Name">
+</div>
+
+<div class="row">
+<label>Father's name :</label>
+<input type="text">
+</div>
+
+<div class="row">
+<label>Date of birth :</label>
+<input type="text" placeholder="Day" size="4"> -
+<input type="text" placeholder="Month" size="6"> -
+<input type="text" placeholder="Year" size="6">
+(DD-MM-YYYY)
+</div>
+
+<div class="row">
+<label>Mobile no. :</label>
++91 -
+<input type="text">
+</div>
+
+<div class="row">
+<label>Email id :</label>
+<input type="text">
+</div>
+
+<div class="row">
+<label>Password :</label>
+<input type="password">
+</div>
+
+<div class="row">
+<label>Gender :</label>
+<input type="radio" name="g"> Male
+<input type="radio" name="g"> Female
+</div>
+
+<div class="row">
+<label>Department :</label>
+<input type="checkbox"> CSE
+<input type="checkbox"> IT
+<input type="checkbox"> ECE
+<input type="checkbox"> Civil
+<input type="checkbox"> Mech
+</div>
+
+<div class="row">
+<label>Course :</label>
+<select>
+<option>---- Select Current Course's ----</option>
+<option>B.Tech</option>
+<option>BCA</option>
+<option>B.Sc</option>
+<option>M.Tech</option>
+</select>
+</div>
+
+<div class="row">
+<label>Student photo :</label>
+<input type="file">
+</div>
+
+<div class="row">
+<label>City :</label>
+<input type="text">
+</div>
+
+<div class="row">
+<label>Address :</label><br>
+<textarea rows="4" cols="50"></textarea>
+</div>
+
+<div class="btn">
+<input type="submit" value="Register">
+</div>
+
+</form>
+
+</div>
+
+</body>
+</html>
